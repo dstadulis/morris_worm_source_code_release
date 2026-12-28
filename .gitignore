@@ -1,0 +1,14 @@
+# Build artifacts that must not pollute the archival tree.
+# Note: The 18 original baseline artifacts (the 17 files from 1988 including
+# don.oo, mkwds, zs, and tmp.c, plus morris_worm_source_code.tar) are tracked
+# in Git and unaffected by these ignore rules.
+*.o
+object.o
+dumb
+core
+
+# OS and editor noise
+.DS_Store
+*~
+*.swp
+*.swo

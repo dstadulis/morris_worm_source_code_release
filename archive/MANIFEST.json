@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "title": "Morris Worm Original Source Code (1988) — Archival Manifest",
+  "source": {
+    "internet_archive_identifier": "morris_worm_source_code_release",
+    "internet_archive_url": "https://archive.org/details/morris_worm_source_code_release",
+    "collections": [
+      "malwaremuseum",
+      "softwarehistory"
+    ],
+    "uploader": "jscott@archive.org",
+    "curator": "Jason Scott",
+    "added_utc": "2026-12-27T03:43:32Z",
+    "undarked_utc": "2026-12-28T18:51:19Z",
+    "curation_comment": "Revealed at CCC",
+    "tarball": {
+      "name": "morris_worm_source_code.tar",
+      "url": "https://archive.org/download/morris_worm_source_code_release/morris_worm_source_code.tar",
+      "size": 153600,
+      "filecount": 17,
+      "md5": "837df0339b4244b3cb8a1570e46d19ba",
+      "sha1": "7136df8a5719c696c5be6eb419471e7729b7161e",
+      "sha256": "eb94231d66da001bab1c43dad5600b778048606fec68aca62aebf01d20a24a8e",
+      "crc32": "303b8401",
+      "member_mtime_utc": "2026-12-24T15:27:34Z"
+    }
+  },
+  "presentation": {
+    "conference": "40C3 (40th Chaos Communication Congress)",
+    "event_id": "40c3-3056",
+    "title": "Hunting for the Worm: The Recovery of the Morris Worm's Original Source Code After 38 Years",
+    "speaker": "Sebastian Garcia (eldraco)",
+    "speaker_github": "https://github.com/eldraco/",
+    "event_url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-3056-hunting-for-the-worm-the-recovery-of-the-morris-worm-s-original-source-code-after-38-years/",
+    "scheduled_cet": "2026-12-28 20:00-21:00 CET"
+  },
+  "historical_attribution": {
+    "creator": "Robert Tappan Morris",
+    "approximate_author_date": "1988-10-15T12:00:00-0400",
+    "note": "Exact 1988 per-file filesystem mtimes were not preserved in morris_worm_source_code.tar (all 17 entries carry packaging timestamp 2026-12-24T15:27:34Z). The single root baseline commit (archive branch, tagged archive-org-2026-12-28 and v1988-original) preserves all 17 unmodified 1988 files alongside the verbatim morris_worm_source_code.tar container using an approximate October 1988 historical authorship date; don.oo is a precompiled Sun-3 mc68020 object file whose original C source was not present in the release directory."
+  },
+  "baseline_branch": "archive",
+  "baseline_tags": [
+    "archive-org-2026-12-28",
+    "v1988-original"
+  ],
+  "files": [
+    {
+      "name": "Makefile",
+      "tar_path": "morris_worm_source_code/Makefile",
+      "size": 350,
+      "type": "makefile script text, ASCII text",
+      "md5": "cb69b6d02a39f40bf0e5738cc75d0b34",
+      "sha1": "b76cea05d47dbf705a8318b3c2af199350ec75de",
+      "sha256": "052ef3d15038375394aa22aafa2aa33eb245d55676646e4c1f0afadf533599cd",
+      "crc32": "c2881ec4"
+    },
+    {
+      "name": "crack.c",
+      "tar_path": "morris_worm_source_code/crack.c",
+      "size": 4638,
+      "type": "c program text, ASCII text",
+      "md5": "29f2999af8b8cde7e85a84a27b62320f",
+      "sha1": "4ce1477e1b3d1ad1c9041094050ac129a37d3f6f",
+      "sha256": "7cb94508265304d3dca6912b908fc564e558fe76186b0bb93067dda1b78f69b9",
+      "crc32": "4b2da2c5"
+    },
+    {
+      "name": "don.oo",
+      "tar_path": "morris_worm_source_code/don.oo",
+      "size": 10248,
+      "type": "a.out SunOS mc68020 executable not stripped",
+      "md5": "6c56ee011022a762c7a82aa78a911b43",
+      "sha1": "8c31020edd371b71261223822fa57bdcfdeb2bcf",
+      "sha256": "bf093a1cdda9f63500032d0c97c37ff1af3b1c72bd9381294b2ec75f3bbbf1e5",
+      "crc32": "ef028359"
+    },
+    {
+      "name": "dumb.c",
+      "tar_path": "morris_worm_source_code/dumb.c",
+      "size": 2334,
+      "type": "c program text, ASCII text",
+      "md5": "ecb75a23d0cbc9d6012395bb632f6f33",
+      "sha1": "6d3ed0bf3b10ba87b5feaf502fc850eae2d0ee12",
+      "sha256": "e58b03426a4ee1e5e615300b14abb9ee604df82a8a56fbf691c2f28bb4cfeb05",
+      "crc32": "1251a509"
+    },
+    {
+      "name": "dumb.h",
+      "tar_path": "morris_worm_source_code/dumb.h",
+      "size": 1573,
+      "type": "c program text, ASCII text",
+      "md5": "bf79163786b752d56065123cc1787617",
+      "sha1": "a71f739355321d8e9df3f24a6f7901469a3be96c",
+      "sha256": "613224d5f831579bf3d58da3f250d35b88e67eacb3673f140a6f5b3d159b4e06",
+      "crc32": "5f9bd3a6"
+    },
+    {
+      "name": "hit.c",
+      "tar_path": "morris_worm_source_code/hit.c",
+      "size": 18623,
+      "type": "c program text, ASCII text",
+      "md5": "55cede1964faec51e0a5f5922590b110",
+      "sha1": "542148336fbc8bf6849907f625880144ee281fe3",
+      "sha256": "8e9c9c3ad5bf891a17b88e665905030686b35712135817de4ef9d334dfe917ac",
+      "crc32": "26302d56"
+    },
+    {
+      "name": "hosts.c",
+      "tar_path": "morris_worm_source_code/hosts.c",
+      "size": 1481,
+      "type": "c program text, ASCII text",
+      "md5": "462ab3c3885a9ec6eb78eb847ae209f4",
+      "sha1": "46e4e82558f0a6a4d5fa9053cfcf093222c8e432",
+      "sha256": "6909a218a7238472c6b6efeb4a02b6647a3cf17a29b6c360cd851f61fb34ca9d",
+      "crc32": "f5d0b308"
+    },
+    {
+      "name": "if.c",
+      "tar_path": "morris_worm_source_code/if.c",
+      "size": 6769,
+      "type": "c program text, ASCII text",
+      "md5": "43daa62fe6a63a63b902de50d1889ce0",
+      "sha1": "dacdf2e96ff85a70f93566651b39e4cc0c293a88",
+      "sha256": "33a0716e39f1316e0e86ed6112ab8d6569c1e27f2d575e55d2539ab43fba3591",
+      "crc32": "8d1c7ce1"
+    },
+    {
+      "name": "l1.c",
+      "tar_path": "morris_worm_source_code/l1.c",
+      "size": 1542,
+      "type": "c program text, ASCII text",
+      "md5": "e49ac1f680ad385b48bda4dabbc594c5",
+      "sha1": "cbd7b9bb6cff3c8ce0fe728edbe671b0b22ad279",
+      "sha256": "a9d613f5c7899fc14d08dc12723c75bed7587669f3874b27a6dde95277d61279",
+      "crc32": "b6f38c99"
+    },
+    {
+      "name": "mkwds",
+      "tar_path": "morris_worm_source_code/mkwds",
+      "size": 32768,
+      "type": "a.out SunOS mc68020 demand paged executable not stripped",
+      "md5": "5036fb6204132d7416f8f21ef52b4dd8",
+      "sha1": "020b15fa092570d7e26fdc11c63656ae8a15c466",
+      "sha256": "1cc62a018b7153d327437efc300bd0896b378728b579b818c7ab9ff92f06a9e5",
+      "crc32": "037dd000"
+    },
+    {
+      "name": "mkwds.c",
+      "tar_path": "morris_worm_source_code/mkwds.c",
+      "size": 240,
+      "type": "c program text, ASCII text",
+      "md5": "8b79a59b443561378ddde85bbce91c42",
+      "sha1": "898da7043b8329e8ff55a3fea13dc7c770aae73f",
+      "sha256": "80bcdc18b34e5f80e053e8d44aa84fb6a9a70bc272d603edcce9277ebfac4b19",
+      "crc32": "c834df52"
+    },
+    {
+      "name": "objects.c",
+      "tar_path": "morris_worm_source_code/objects.c",
+      "size": 1469,
+      "type": "c program text, ASCII text",
+      "md5": "1995f53c30d3fad519d7258fd4c8fcf1",
+      "sha1": "3e04ae40bdb8b5ca475316fe4ecdf0dc0768c1ca",
+      "sha256": "d127816a33d71bd5bb71a582120a67dd8b2b5eb67c15ce31caf9930f58a91e2b",
+      "crc32": "1216e959"
+    },
+    {
+      "name": "other.c",
+      "tar_path": "morris_worm_source_code/other.c",
+      "size": 2721,
+      "type": "c program text, ASCII text",
+      "md5": "a257f3ed00a366b242830be6b1ca31b4",
+      "sha1": "d67a55187d43cfd6452fe5f96104459a7cd49dee",
+      "sha256": "fb8ab3a2212120d9397c19f70eeacad504789d1f4d1aef732c0d363b979e28ca",
+      "crc32": "e7d60f8a"
+    },
+    {
+      "name": "tmp.c",
+      "tar_path": "morris_worm_source_code/tmp.c",
+      "size": 2607,
+      "type": "c program text, ASCII text",
+      "md5": "966cafedb011b312242663341055f21f",
+      "sha1": "70f12786ff77ba99ba268dad3677a801db1a5dc0",
+      "sha256": "b73c1f2de02a0cda7e4a5c1d8ee2c20934a89b3e2a64cea8c85987c3ae71d8a3",
+      "crc32": "54aff42a"
+    },
+    {
+      "name": "wds.c",
+      "tar_path": "morris_worm_source_code/wds.c",
+      "size": 13566,
+      "type": "ASCII text",
+      "md5": "3494debc9bda98836dd4a0525503feec",
+      "sha1": "68ed78fdc12526642c536426c46d40ea7619e84e",
+      "sha256": "9f0f1bdd81a80718031406ce55e07180d015346eb0287d259b639841613f0d50",
+      "crc32": "d00eadca"
+    },
+    {
+      "name": "zs",
+      "tar_path": "morris_worm_source_code/zs",
+      "size": 32768,
+      "type": "a.out SunOS mc68020 demand paged executable not stripped",
+      "md5": "13a94ee999c2c0e9f3c3656e0f9cc733",
+      "sha1": "e36797b0bae17ecb24d41493931d1e57db8768c3",
+      "sha256": "438c4a8b2844e974cf2fe9bafa42ed4a8d6644c39cbff1ce3b3eb011cbf68bff",
+      "crc32": "b843b9ab"
+    },
+    {
+      "name": "zs.c",
+      "tar_path": "morris_worm_source_code/zs.c",
+      "size": 772,
+      "type": "c program text, ASCII text",
+      "md5": "fc46e41f1f892b20ca4c5426df6505ac",
+      "sha1": "c9bbca0ded96b6d886299fdc7356db4d11445d08",
+      "sha256": "b5249af7a4ff836ab363fab19f1c43443e0d391b164c45ef931960c77aabbdd1",
+      "crc32": "15b90f2a"
+    }
+  ]
+}

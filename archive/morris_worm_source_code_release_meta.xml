@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <identifier>morris_worm_source_code_release</identifier>
+  <collection>malwaremuseum</collection>
+  <collection>softwarehistory</collection>
+  <title>Morris Worm Source Code</title>
+  <uploader>jscott@archive.org</uploader>
+  <mediatype>software</mediatype>
+  <publicdate>2026-12-27 03:43:32</publicdate>
+  <addeddate>2026-12-27 03:43:32</addeddate>
+  <noindex>true</noindex>
+  <curation>[curator]Jason Scott[/curator][date]20261228185119[/date][state]un-dark[/state][comment]Revealed at CCC[/comment]</curation>
+  <collection_added>softwarehistory</collection_added>
+  <description>&lt;b&gt;&lt;a href="https://archive.org/download/morris_worm_source_code_release/morris_worm_source_code.tar/" rel="ugc nofollow"&gt;CLICK HERE TO BROWSE THE FILES.&lt;/a&gt;&lt;/b&gt;&lt;br /&gt;&lt;br /&gt;The Morris Worm, or Internet Worm, of November 2, 1988, was a self-replicating computer program that infected VAX computers running 4.2 and 4.3 BSD UNIX and Sun-3 workstations running SunOS. It was the first worm on the Internet, and the first to gain significant mainstream media attention. It was written by Robert Tappan Morris, a graduate student at Cornell University, and launched from a computer at MIT between 7:26 p.m. and about 8:00 p.m. EST on November 2, 1988; the exact minute was never recorded. In January 1990, Morris became the first person convicted by a jury under the damage and disruption provision of the 1986 Computer Fraud and Abuse Act, 18 U.S.C. § 1030(a)(5)(A).</description>
+  <creator>Robert Tappan Morris</creator>
+  <date>1988</date>
+  <noarchivetorrent>true</noarchivetorrent>
+</metadata>
